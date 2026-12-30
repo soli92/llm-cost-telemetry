@@ -1,6 +1,6 @@
 {
   "name": "@soli92/llm-cost-telemetry",
-  "version": "0.1.0",
+  "version": "1.0.0",
   "description": "Zero-dependency token & cost telemetry for LLM apps: estimate USD per request, rolling averages, and context budget heuristics.",
   "type": "module",
   "main": "./dist/index.js",
@@ -45,13 +45,29 @@
     "access": "public"
   },
   "release": {
-    "branches": ["main"],
+    "branches": [
+      "main"
+    ],
     "plugins": [
       "@semantic-release/commit-analyzer",
       "@semantic-release/release-notes-generator",
-      ["@semantic-release/changelog", { "changelogFile": "CHANGELOG.md" }],
+      [
+        "@semantic-release/changelog",
+        {
+          "changelogFile": "CHANGELOG.md"
+        }
+      ],
       "@semantic-release/npm",
-      ["@semantic-release/git", { "assets": ["CHANGELOG.md", "package.json", "package-lock.json"] }],
+      [
+        "@semantic-release/git",
+        {
+          "assets": [
+            "CHANGELOG.md",
+            "package.json",
+            "package-lock.json"
+          ]
+        }
+      ],
       "@semantic-release/github"
     ]
   },
